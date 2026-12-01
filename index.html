@@ -135,7 +135,7 @@
        SECTIONS & EXPERIENCE
        ========================================================================== */
     section {
-      margin-bottom: 14px;
+      margin-top: 20px;
     }
 
     h2 {
@@ -150,7 +150,7 @@
     }
 
     .job {
-      margin-bottom: 16px;
+      margin-top: 16px;
       /* Increases separation between roles */
       padding-bottom: 4px;
     }
@@ -194,26 +194,51 @@
     }
 
     .job-subteam {
-      font-size: 8.8pt;
+      /* font-size: 8.8pt; */
       font-style: italic;
       font-weight: 500;
       color: #4a5568;
-      margin-bottom: 4px;
+      margin-bottom: 5px;
+      margin-top: 10px;
+    }
+
+    .job-project {
+      padding-bottom: 15px;
+    }
+
+    @media print{
+      .job-project{
+        padding-bottom: 1px;
+      }
+    }
+
+    .job-project:last-child {
+      padding-bottom: 0px;
+    }
+
+    .job-track {
+      /* font-size: 8.8pt; */
+      font-weight: 700;
+      color: #1a365d;
+      margin-top: 10px;
+      margin-bottom: 5px;
     }
 
     /* Left-aligned, readable bullet points */
     ul {
       list-style-type: disc;
       padding-left: 18px;
-      margin-top: 3px;
+      margin-top: 10px;
+      margin-bottom: 5px;
     }
 
     li {
-      margin-bottom: 3.5px;
+      margin-bottom: 5px;
       font-size: 9.1pt;
       line-height: 1.42;
       color: #2d3748;
       text-align: left;
+      margin-top: 5px;
     }
 
     li strong {
@@ -334,8 +359,9 @@
   <div class="page">
     <!-- Print Button (Hidden in Print) -->
     <div class="top-actions no-print">
-      <!-- <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button> -->
-      <a href="Mohit_Sharma_Resume.pdf" download class="no-print">Download PDF</a>
+      <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+      &nbsp;
+      <!-- <a href="Mohit_Sharma_Resume.pdf" download class="no-print">Download PDF</a> -->
     </div>
 
     <!-- Header -->
@@ -382,7 +408,8 @@
           <li><strong>Platform Direction:</strong> Unified multi-year architecture across <strong>200+ active
               repositories</strong>, aligning global squads under one roadmap.</li>
           <li><strong>Scalability Initiative:</strong> Eliminated <strong>20M-row write storms</strong> reclaiming
-            <strong>350 GB RDS storage (150 GB index savings)</strong>.</li>
+            <strong>350 GB RDS storage (150 GB index savings)</strong>.
+          </li>
           <li><strong>Zero-Drift Resilience:</strong> Pioneered phased migration standards across transactional and
             analytical tiers, safeguarding Fortune 500 compliance SLAs during core overhauls.</li>
           <li>
@@ -434,21 +461,30 @@
           <div class="job-date">2021 – 2024</div>
         </div>
         <div class="job-subteam">Google Search Page Ads (Vehicle Ads Vertical &amp; Serving Infrastructure)</div>
-        <ul>
-          <li>
-            <strong>Config-Driven Building-Block Platform:</strong>
-            Saved <strong>60% time-to-market </strong> and <strong>80% in developer effort</strong> for new format
-            introduction.
-          </li>
-          <li>Architected a declarative ad platform infrastructure automating <strong>AdMixer auction
-              registration</strong> and <strong>server-side rendering</strong>;</li>
-          <li>
-            <strong>Monetization &amp; Vehicle Ads Leadership:</strong> Served as Tech Lead for Search Page Ads (Vehicle
-            Ads vertical) formats, refining AI ranking and conjure captivating ad experience to directly deliver
-            <strong>$xxxM in ARR</strong>.
-          </li>
-        </ul>
+        <div class="job-project">
+          <div class="job-track">Vehicle Ads Vertical &amp; Monetization</div>
+          <ul>
+            <li>Served as Format Tech Lead across ranking, auction, and UX squads, scaling automotive Search ads to
+              <strong>$xxxM ARR</strong>.
+            </li>
+            <li>Launched inventory-backed <strong>Vehicle Text Ads</strong> on Google Search, expanding query coverage
+              and
+              incremental monetization.</li>
+          </ul>
+        </div>
+        <div class="job-project">
+          <div class="job-track">Declarative Ad-Serving Platform</div>
+          <ul>
+            <li>Architected a config-driven platform automating <strong>AdMixer</strong> onboarding and server-side
+              ads rendering on Search Page results </li>
+            <li>Reduced time-to-market by <strong>60%</strong> and developer effort by <strong>80%</strong> for new ads
+              format</li>
+            <li>Drove cross-org adoption across multiple Search verticals (including <strong>Jobs</strong>), eliminating
+              bespoke per-vertical serving pipelines.</li>
+          </ul>
+        </div>
       </div>
+
 
       <!-- Adobe (Earlier) -->
       <div class="job">
@@ -460,20 +496,40 @@
           <div class="job-date">2016 – 2021, 2012 – 2014</div>
         </div>
         <div class="job-subteam">Enterprise Commerce, Creative Cloud &amp; Primetime</div>
-        <ul>
-          <li><strong>Adobe Sign Monolith Decomposition:</strong> Led the domain-driven decoupling of the Adobe Sign
-            core monolith into decoupled microservices, drastically reducing blast radiuses.</li>
-          <li>
-            <strong>Enterprise Workflow &amp; Batch Systems:</strong> Built a fault-tolerant async workflow engine for
-            partner marketplaces; restructured batch packaging to a <strong>master-worker model</strong>, multiplying
-            throughput.
-          </li>
-          <li>
-            <strong>Adobe Primetime Media Server:</strong> Engineered streaming infrastructure sustaining <strong>100K+
-              concurrent live streams</strong>; authored late-binding <strong>Alternate Audio</strong> in Adobe Media
-            Server.
-          </li>
-        </ul>
+
+        <div class="job-project">
+          <div class="job-track">Enterprise Commerce - Partner Market Place</div>
+          <ul>
+            <li>Designed configurable multi-step fault-tolerant async <u><strong>workflow engine</strong></u> onboarding Adobe products
+              in partner marketplaces</li>
+            <li>
+              Architected business analytics service serving Kibana dashboard over Elastic Search using async
+              multi-source data collection over kafka</li>
+            <li>
+              Lead new micro-services design for Adobe Sign breaking apart from monolith architecture</li>
+          </ul>
+        </div>
+        <div class="job-project">
+          <div class="job-track">Creative Cloud Enterprise Service</div>
+          <ul>
+            <li>Crafted multiple micro-services architecture to generate pre-licensed platform specific
+              packages of adobe products for offline and online installation</li>
+            <li>
+              Supervised architecture changes to use master-slave design for batch processing jobs
+              enhancing critical business engagement multi-fold
+            </li>
+          </ul>
+        </div>
+        <div class="job-project">
+          <div class="job-track">Adobe Primetime</div>
+          <ul>
+            <li>Delivered video streaming for 100K+ concurrent users via multi-layer micro-services and a real-time
+              observability system </li>
+            <li>
+              Lead developer of <strong>late-binding “Alternate Audio”</strong> in Adobe Media Server
+            </li>
+          </ul>
+        </div>
       </div>
 
       <!-- Octro -->
