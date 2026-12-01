@@ -31,7 +31,16 @@
       -webkit-font-smoothing: antialiased;
       overflow-wrap: break-word;
     }
+@page {
+  size: A4;
+  margin: 10mm;
+}
 
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
     /* ==========================================================================
        SCREEN VIEW CONTAINER
        ========================================================================== */
@@ -323,7 +332,8 @@
   <div class="page">
     <!-- Print Button (Hidden in Print) -->
     <div class="top-actions no-print">
-      <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+      <!-- <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button> -->
+      <a href="Mohit_Sharma_Resume.pdf" download class="no-print">Download PDF</a>
     </div>
 
     <!-- Header -->
@@ -374,11 +384,7 @@
           </li>
           <li><strong>Zero-Drift Resilience:</strong> Pioneered phased migration standards across transactional and
             analytical tiers, safeguarding Fortune 500 compliance SLAs during core overhauls.</li>
-          <li>
-            <strong>AI-SDLC Charter (<code>ALM-Context</code>):</strong>
-            Launched the division’s AI engineering initiative across
-            <strong>200+ repositories</strong>, compressing cross-repo feature discovery from days to hours.
-          </li>
+          <li><strong>Agentic Engineering Platform (<code>ALM-Context</code>):</strong> Pioneered an internal agentic platform across <strong>200+ active repositories</strong>, accelerating PRD-to-feature delivery, automated bug investigation, and architectural bottleneck discovery.</li>
         </ul>
       </div>
 
